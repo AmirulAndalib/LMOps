@@ -1,5 +1,5 @@
 absl-py==1.0.0
-aiohttp==3.8.5
+aiohttp==3.14.4
 aiosignal==1.2.0
 alembic==1.7.7
 appdirs==1.4.4
@@ -20,7 +20,7 @@ boto3==1.16.34
 botocore==1.19.63
 Brotli==1.0.9
 cachetools==5.0.0
-certifi==2023.7.22
+certifi==2026.10.18
 cffi==1.15.0
 chardet==4.0.0
 charset-normalizer==2.0.12
@@ -54,7 +54,7 @@ execnet==1.9.0
 executing==0.8.3
 faiss-cpu==1.7.2
 fasteners==0.17.3
-filelock==3.6.0
+filelock==4.3.0
 fire==0.4.0
 flake8==4.0.1
 Flask==2.3.2
@@ -110,12 +110,12 @@ MarkupSafe==1.1.1
 matplotlib==3.5.1
 matplotlib-inline==0.1.3
 mccabe==0.6.1
-msgpack==1.0.3
+msgpack==1.2.3
 mujoco-py==2.1.2.14
 multidict==6.0.2
 multiprocess==0.70.12.2
 mypy-extensions==0.4.3
-nltk==3.7
+nltk==3.10.4
 numba==0.55.1
 numpy==1.22.3
 oauthlib==3.2.2
@@ -133,7 +133,7 @@ pbr==5.8.1
 pexpect==4.8.0
 phonemizer==3.0.1
 pickleshare==0.7.5
-Pillow==10.0.1
+Pillow==13.0.0
 Pint==0.16.1
 plac==1.3.4
 platformdirs==2.5.1
@@ -217,7 +217,7 @@ timm==0.5.4
 tokenizers==0.11.6
 tomli==2.0.1
 toolz==0.11.2
-torch==1.11.0
+torch==2.13.0
 torchaudio==0.11.0
 torchvision==0.12.0
 tqdm==4.63.0

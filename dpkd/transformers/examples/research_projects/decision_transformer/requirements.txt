@@ -1,5 +1,5 @@
 absl-py==1.0.0
-aiohttp==3.8.5
+aiohttp==3.14.4
 aiosignal==1.2.0
 alembic==1.7.7
 appdirs==1.4.4
@@ -54,7 +54,7 @@ execnet==1.9.0
 executing==0.8.3
 faiss-cpu==1.7.2
 fasteners==0.17.3
-filelock==3.6.0
+filelock==4.3.0
 fire==0.4.0
 flake8==4.0.1
 Flask==2.3.2
@@ -115,7 +115,7 @@ mujoco-py==2.1.2.14
 multidict==6.0.2
 multiprocess==0.70.12.2
 mypy-extensions==0.4.3
-nltk==3.7
+nltk==3.10.4
 numba==0.55.1
 numpy==1.22.3
 oauthlib==3.2.2
